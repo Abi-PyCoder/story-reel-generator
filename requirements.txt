@@ -1,0 +1,7 @@
+streamlit
+manim
+edge-tts
+kokoro
+soundfile
+faster-whisper
+numpy
